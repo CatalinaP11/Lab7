@@ -1,0 +1,14 @@
+#pagina {
+	background-color: #b6a3c2;
+	font-family: 'Times New Roman', Times, serif;
+	margin: 25px;
+}
+#poza {
+	display: block;
+	width: 500px;
+	height:300px;
+	opacity: 0.8;	
+}
+#buton {
+	margin-top: 20px;
+}
